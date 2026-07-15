@@ -1,0 +1,2 @@
+# Package Name : Abhk_PGPTestProject2bccfefd99b0433abd5542582da9734d_exported
+This is a webMethods package and requires a webMethods Integration Server to host it. Package versioning and configuration can be found in the package [manifest](./Abhk_PGPTestProject2bccfefd99b0433abd5542582da9734d_exported/manifest.v3) file. Service and API documentation is available on the package's home page http://&lt;server&gt;:&lt;port&gt;/&lt;packagename>.
